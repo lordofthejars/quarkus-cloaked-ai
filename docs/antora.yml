@@ -1,0 +1,5 @@
+name: quarkus-cloakedai
+title: Cloakedai
+version: dev
+nav:
+  - modules/ROOT/nav.adoc
