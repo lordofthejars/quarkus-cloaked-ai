@@ -18,7 +18,7 @@
         <dependency>
             <groupId>com.ironcorelabs</groupId>
             <artifactId>ironcore-alloy-java</artifactId>
-            <version>0.12.2</version>
+            <version>0.13.1</version>
         </dependency>
         <dependency>
             <groupId>com.sun.jna</groupId>
